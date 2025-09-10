@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Coffee Star</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+
+  <!-- Bootstrap Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+  />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" tabindex="0">
+
+  <!-- Navbar -->
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark bg-coffee fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#home">
+        <span class="brand-mark me-2">CS</span>
+        <span class="fw-bold">Coffee Star</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent" aria-controls="navContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#locations">Locations</a></li>
+          <li class="nav-item"><a class="nav-link" href="#order">Order Online</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn btn-cream btn-sm px-3" href="#order">Order Now</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home" class="hero d-flex align-items-center text-white">
+    <div class="overlay"></div>
+    <div class="container position-relative">
+      <div class="row">
+        <div class="col-lg-8 col-xl-7">
+          <h1 class="display-4 fw-bold mb-3">Brewed to inspire every moment</h1>
+          <p class="lead mb-4">
+            From bold espresso to silky lattes, Coffee Star crafts your perfect cup with ethically sourced beans.
+          </p>
+          <div class="d-flex gap-3">
+            <a href="#menu" class="btn btn-cream text-coffee fw-semibold px-4 py-2">Explore Menu</a>
+            <a href="#order" class="btn btn-outline-light fw-semibold px-4 py-2">Order Online</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu -->
+  <section id="menu" class="py-5 section-cream">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
+        <h2 class="section-title mb-0">Menu</h2>
+        <ul class="nav nav-pills" id="menuTabs" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="drinks-tab" data-bs-toggle="pill" data-bs-target="#drinks" type="button" role="tab">Drinks</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="pastries-tab" data-bs-toggle="pill" data-bs-target="#pastries" type="button" role="tab">Pastries</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="seasonal-tab" data-bs-toggle="pill" data-bs-target="#seasonal" type="button" role="tab">Seasonal</button>
+          </li>
+        </ul>
+      </div>
+
+      <div class="tab-content">
+        <!-- Drinks -->
+        <div class="tab-pane fade show active" id="drinks" role="tabpanel">
+          <div class="row g-4">
+            <div class="col-sm-6 col-lg-4">
+              <div class="card h-100 shadow-sm hover-lift">
+                <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Espresso">
+                <div class="card-body">
+                  <h5 class="card-title">Espresso</h5>
+                  <p class="card-text small text-muted">Rich, aromatic, and intensely smooth.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">$2.50</span>
+                    <button class="btn btn-outline-coffee btn-sm add-to-order" data-item="Espresso" data-price="2.5">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+              <div class="card h-100 shadow-sm hover-lift">
+                <img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Cappuccino">
+                <div class="card-body">
+                  <h5 class="card-title">Cappuccino</h5>
+                  <p class="card-text small text-muted">Velvety foam with balanced espresso and milk.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">$3.50</span>
+                    <button class="btn btn-outline-coffee btn-sm add-to-order" data-item="Cappuccino" data-price="3.5">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+              <div class="card h-100 shadow-sm hover-lift">
+                <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Latte">
+                <div class="card-body">
+                  <h5 class="card-title">Latte</h5>
+                  <p class="card-text small text-muted">Silky steamed milk over a double shot.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">$3.75</span>
+                    <button class="btn btn-outline-coffee btn-sm add-to-order" data-item="Latte" data-price="3.75">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pastries -->
+        <div class="tab-pane fade" id="pastries" role="tabpanel">
+          <div class="row g-4">
+            <div class="col-sm-6 col-lg-4">
+              <div class="card h-100 shadow-sm hover-lift">
+                <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Croissant">
+                <div class="card-body">
+                  <h5 class="card-title">Butter Croissant</h5>
+                  <p class="card-text small text-muted">Flaky, buttery layers baked fresh daily.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">$2.25</span>
+                    <button class="btn btn-outline-coffee btn-sm add-to-order" data-item="Croissant" data-price="2.25">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+              <div class="card h-100 shadow-sm hover-lift">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Muffin">
+                <div class="card-body">
+                  <h5 class="card-title">Blueberry Muffin</h5>
+                  <p class="card-text small text-muted">Bursting with berries, soft and sweet.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">$2.00</span>
+                    <button class="btn btn-outline-coffee btn-sm add-to-order" data-item="Muffin" data-price="2">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+              <div class="card h-100 shadow-sm hover-lift">
+                <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Brownie">
+                <div class="card-body">
+                  <h5 class="card-title">Chocolate Brownie</h5>
+                  <p class="card-text small text-muted">Fudgy center with a crisp top.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">$2.75</span>
+                    <button class="btn btn-outline-coffee btn-sm add-to-order" data-item="Brownie" data-price="2.75">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Seasonal -->
+        <div class="tab-pane fade" id="seasonal" role="tabpanel">
+          <div class="row g-4">
+            <div class="col-sm-6 col-lg-4">
+              <div class="card h-100 shadow-sm hover-lift">
+                <img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Pumpkin Spice Latte">
+                <div class="card-body">
+                  <h5 class="card-title">Pumpkin Spice Latte</h5>
+                  <p class="card-text small text-muted">Autumn spices with velvety milk.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">$4.25</span>
+                    <button class="btn btn-outline-coffee btn-sm add-to-order" data-item="Pumpkin Spice Latte" data-price="4.25">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+              <div class="card h-100 shadow-sm hover-lift">
+                <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Iced Caramel Macchiato">
+                <div class="card-body">
+                  <h5 class="card-title">Iced Caramel Macchiato</h5>
+                  <p class="card-text small text-muted">Chilled espresso layered with caramel.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">$4.50</span>
+                    <button class="btn btn-outline-coffee btn-sm add-to-order" data-item="Iced Caramel Macchiato" data-price="4.5">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+              <div class="card h-100 shadow-sm hover-lift">
+                <img src="https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Mint Mocha">
+                <div class="card-body">
+                  <h5 class="card-title">Mint Mocha</h5>
+                  <p class="card-text small text-muted">Cool mint meets rich cocoa.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">$4.00</span>
+                    <button class="btn btn-outline-coffee btn-sm add-to-order" data-item="Mint Mocha" data-price="4">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div> <!-- tab-content -->
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-md-6">
+          <img
+            class="img-fluid rounded shadow-sm hover-lift"
+            src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=1200&auto=format&fit=crop"
+            alt="Coffee Star roasting beans"
+          />
+        </div>
+        <div class="col-md-6">
+          <h2 class="section-title mb-3">Our story</h2>
+          <p class="mb-3">
+            Coffee Star began with a simple promise: elevate the everyday ritual. We roast in small batches, partner with responsible growers, and craft each drink for balance and brightness.
+          </p>
+          <p class="mb-4">
+            From our first neighborhood café to a growing family of shops, we remain devoted to hospitality, community, and great coffee.
+          </p>
+          <a href="#locations" class="btn btn-coffee">Find a café</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Locations -->
+  <section id="locations" class="py-5 section-cream">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-end mb-4">
+        <h2 class="section-title">Locations</h2>
+        <a href="#contact" class="link-coffee">See main branch</a>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm hover-lift">
+            <img src="https://images.unsplash.com/photo-1461988625982-7e46a099bf4f?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Downtown café">
+            <div class="card-body">
+              <h5 class="card-title">Downtown</h5>
+              <p class="card-text small text-muted">Open daily 7am–9pm</p>
+              <a href="#contact" class="btn btn-outline-coffee btn-sm">Directions</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm hover-lift">
+            <img src="https://images.unsplash.com/photo-1470167290877-7d5d3446de4c?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Riverside café">
+            <div class="card-body">
+              <h5 class="card-title">Riverside</h5>
+              <p class="card-text small text-muted">Open daily 8am–8pm</p>
+              <a href="#contact" class="btn btn-outline-coffee btn-sm">Directions</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm hover-lift">
+            <img src="https://images.unsplash.com/photo-1461988091159-192b6df7054f?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Campus café">
+            <div class="card-body">
+              <h5 class="card-title">Campus</h5>
+              <p class="card-text small text-muted">Weekdays 7am–7pm</p>
+              <a href="#contact" class="btn btn-outline-coffee btn-sm">Directions</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order Online -->
+  <section id="order" class="py-5">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-end mb-4">
+        <h2 class="section-title">Order online</h2>
+        <span class="small text-muted">Pickup or delivery</span>
+      </div>
+
+      <form id="orderForm" class="row g-3 needs-validation" novalidate>
+        <div class="col-md-4">
+          <label for="coffeeType" class="form-label">Coffee</label>
+          <select id="coffeeType" class="form-select" required>
+            <option value="">Choose...</option>
+            <option>Espresso</option>
+            <option>Latte</option>
+            <option>Cappuccino</option>
+            <option>Americano</option>
+            <option>Mocha</option>
+          </select>
+          <div class="invalid-feedback">Please select a coffee.</div>
+        </div>
+
+        <div class="col-md-4">
+          <label for="size" class="form-label">Size</label>
+          <select id="size" class="form-select" required>
+            <option value="">Choose...</option>
+            <option>Small</option>
+            <option>Medium</option>
+            <option>Large</option>
+          </select>
+          <div class="invalid-feedback">Please select a size.</div>
+        </div>
+
+        <div class="col-md-4">
+          <label for="quantity" class="form-label">Quantity</label>
+          <input id="quantity" type="number" class="form-control" min="1" value="1" required />
+          <div class="invalid-feedback">Please enter a valid quantity.</div>
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label d-block">Fulfillment</label>
+          <div class="btn-group" role="group" aria-label="Fulfillment">
+            <input type="radio" class="btn-check" name="fulfillment" id="pickup" value="Pickup" checked>
+            <label class="btn btn-outline-coffee" for="pickup">Pickup</label>
+
+            <input type="radio" class="btn-check" name="fulfillment" id="delivery" value="Delivery">
+            <label class="btn btn-outline-coffee" for="delivery">Delivery</label>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <label for="notes" class="form-label">Notes (optional)</label>
+          <input id="notes" type="text" class="form-control" placeholder="E.g., extra hot, oat milk" />
+        </div>
+
+        <div class="col-12 d-flex align-items-center gap-3">
+          <button type="submit" class="btn btn-coffee">Place order</button>
+          <span id="orderStatus" class="small text-success d-none">Thanks! Your order has been placed.</span>
+        </div>
+      </form>
+
+      <hr class="my-4">
+
+      <div class="row g-3">
+        <div class="col-md-6">
+          <h6 class="fw-semibold mb-2">Quick add from menu</h6>
+          <div class="d-flex flex-wrap gap-2">
+            <button class="btn btn-outline-coffee btn-sm add-to-order" data-item="Flat White" data-price="3.25">Flat White</button>
+            <button class="btn btn-outline-coffee btn-sm add-to-order" data-item="Cold Brew" data-price="3.00">Cold Brew</button>
+            <button class="btn btn-outline-coffee btn-sm add-to-order" data-item="Mocha" data-price="3.95">Mocha</button>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <h6 class="fw-semibold mb-2">Cart</h6>
+          <ul id="cartList" class="list-group small"></ul>
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <span class="fw-semibold">Total:</span>
+            <span id="cartTotal" class="fw-bold">$0.00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-5 section-cream">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-end mb-4">
+        <h2 class="section-title">Contact</h2>
+        <a href="mailto:hello@coffeestar.com" class="link-coffee">hello@coffeestar.com</a>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <form id="contactForm" class="needs-validation" novalidate>
+            <div class="mb-3">
+              <label for="name" class="form-label">Name</label>
+              <input id="name" type="text" class="form-control" placeholder="Your full name" required />
+              <div class="invalid-feedback">Please enter your name.</div>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input id="email" type="email" class="form-control" placeholder="you@example.com" required />
+              <div class="invalid-feedback">Please provide a valid email.</div>
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" class="form-control" rows="5" placeholder="How can we help?" required></textarea>
+              <div class="invalid-feedback">Please write a message.</div>
+            </div>
+            <button type="submit" class="btn btn-coffee">Send message</button>
+            <p id="formStatus" class="mt-3 small text-success d-none">Thanks! We’ll be in touch soon.</p>
+          </form>
+        </div>
+        <div class="col-lg-6">
+          <div class="ratio ratio-16x9 rounded overflow-hidden shadow-sm">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.843151015528!2d144.9630579153161!3d-37.8142179797515!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzfCsDQ4JzUxLjIiUyAxNDTCsDU3JzQ3LjAiRQ!5e0!3m2!1sen!2s!4v1614123456789"
+              style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Coffee Star main branch"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-5 bg-dark text-light">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="d-flex align-items-center mb-2">
+            <span class="brand-mark me-2">CS</span>
+            <h5 class="mb-0">Coffee Star</h5>
+          </div>
+          <p class="small text-secondary mb-3">Savor, connect, repeat — your daily ritual perfected.</p>
+          <div class="d-flex gap-3">
+            <a class="text-light opacity-75 hover-bright" href="#" aria-label="Twitter"><i class="bi bi-twitter-x fs-5"></i></a>
+            <a class="text-light opacity-75 hover-bright" href="#" aria-label="Facebook"><i class="bi bi-facebook fs-5"></i></a>
+            <a class="text-light opacity-75 hover-bright" href="#" aria-label="Instagram"><i class="bi bi-instagram fs-5"></i></a>
+            <a class="text-light opacity-75 hover-bright" href="#" aria-label="TikTok"><i class="bi bi-tiktok fs-5"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6 class="text-uppercase small fw-bold mb-3">Explore</h6>
+          <ul class="list-unstyled small">
+            <li><a class="text-decoration-none text-light opacity-75 hover-bright" href="#menu">Menu</a></li>
+            <li><a class="text-decoration-none text-light opacity-75 hover-bright" href="#about">About</a></li>
+            <li><a class="text-decoration-none text-light opacity-75 hover-bright" href="#locations">
